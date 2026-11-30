@@ -1,0 +1,9 @@
+include LICENSE
+include README.md
+include pyproject.toml
+include setup.py
+recursive-include cpp CMakeLists.txt *.hpp *.cpp *.cu
+prune cpp/build
+recursive-include src/pcfmt *.py
+recursive-include tests *.py
+recursive-include examples *.py

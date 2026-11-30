@@ -1,0 +1,34 @@
+# Python build / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.dylib
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# CMake / C++ / CUDA build artifacts
+cpp/build/
+cpp/build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+Makefile
+compile_commands.json
+
+# Testing / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local / OS artifacts
+.DS_Store
+*.swp
+*.tmp

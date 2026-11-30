@@ -1,0 +1,51 @@
+
+=== UNIT TEST 1: 1-a-2 Shared Virtual (B-1 Fix) ===
+  E_min = -1.414213562373105, exact -sqrt(2) = -1.414213562373095, |err| = 9.99e-15
+  Z^-1 parity at (0.7, 1.3): max|err| = 3.72e-15
+  [PASS]
+
+=== UNIT TEST 2: Tree b-1-a-2, (1,2)-a-(3,4), and Mixed Tree ===
+  2a (b-1-a-2): max P_vac/Q err = 1.72e-15
+  2b ((1,2)-a-(3,4)): err_12a=4.44e-16, err_34a=3.89e-16, err_Q=2.22e-16
+  2c (mixed tree): max err = 2.22e-16
+  [PASS]
+
+=== UNIT TEST 3: Counterexamples A-1a (H2...N2) & A-1b (M H2...O2) ===
+  A-1a (H2...N2): E(0)=-3.000000000000, E(1e-4)-E(0)=+9.276044e-05, slope=+0.927604 (strictly positive; exact matching +1.0), E(1e-2)-E(0)=+8.971781e-03
+  A-1b (M= 1 H2...O2): min E = -1.000000000000 >= -K = -1.000000000000
+  A-1b (M= 5 H2...O2): min E = -1.000000000000 >= -K = -1.000000000000
+  A-1b (M=20 H2...O2): min E = -1.000000000000 >= -K = -1.000000000000
+  [PASS]
+
+=== UNIT TEST 4: N2/STO-3G (3.5 & 10 A) & N2/6-31G (10 A) Exact RDM/Metric/EK ===
+  N2/STO-3G 10 A: E_spin=-107.4380203252, 2*E(N 4S)=-107.4380203252, diff=+8.527e-11 mHa
+  E_spin - E_spin_rdm = +4.26e-14 Ha, Tr(g1)=14.000000000000, Tr(G2)=182.000000000000, <S^2>=0.00e+00
+  Atomic 2-RDM: intra Gamma_{aI aJ, aJ aI} = [-1.0, -1.0, -1.0] (exact -1.0)
+  Atomic 2-RDM: inter Gamma_{aI bJ, bJ aI} = [0.33333333, 0.33333333, 0.33333333] (exact +0.33333333)
+  N2/6-31G 10 A M^(45,0) evals = [0.         0.         0.66666667 0.66666667] (exact [0, 0, 2/3, 2/3])
+  N2/6-31G 10 A M^(45,1) evals = [0.11111111 0.11111111 0.33333333 0.33333333] (exact [1/9, 1/9, 1/3, 1/3])
+  N2/6-31G 10 A F^EK(2p) vs ROHF f^alpha(N 4S): max|err| = 1.04e-14 Ha
+  [PASS]
+
+=== UNIT TEST 5: H4/STO-3G Explicit Determinant Matrix-Element Parity (< 1e-14) ===
+  E0            : closed=-1.69806543205721, det=-1.69806543205721, |err|=8.88e-16 [OK]
+  v_TT          : closed=+0.36289712544434, det=+0.36289712544434, |err|=1.11e-16 [OK]
+  H_TT_diag     : closed=+0.77379800435211, det=+0.77379800435211, |err|=7.77e-16 [OK]
+  E_spin        : closed=-1.32291110245762, det=-1.32291110245762, |err|=0.00e+00 [OK]
+  E_spin_rdm    : closed=-1.32291110245762, det=-1.32291110245762, |err|=4.44e-16 [OK]
+  v_SS          : closed=-0.06946347905414, det=-0.06946347905414, |err|=2.78e-17 [OK]
+  v_0->1        : closed=-0.03480605274348, det=-0.03480605274348, |err|=0.00e+00 [OK]
+  v_1->0        : closed=-0.03630412075031, det=-0.03630412075031, |err|=6.94e-18 [OK]
+  <SS|H|TT>     : closed=-0.10107048594522, det=-0.10107048594522, |err|=1.80e-16 [OK]
+  <0->1|H|TT>   : closed=-0.09276429984040, det=-0.09276429984040, |err|=6.94e-17 [OK]
+  <1->0|H|TT>   : closed=-0.09276429984040, det=-0.09276429984040, |err|=5.55e-17 [OK]
+  H_SS_diag     : closed=+0.84336526151917, det=+0.84336526151917, |err|=1.22e-15 [OK]
+  [PASS]
+
+=== UNIT TEST 6: JAX AD vs Central FD Gradient (< 1e-8) & Stretched H2...H2 ===
+  E_spin AD vs FD gradient (kappa, theta, c_tt): max|err| = 7.52e-10
+  N2/STO-3G (n_p=3 Kikuchi-3 custom_vjp) AD vs FD: max|err| = 2.50e-09
+  Stretched H2(2.5)...H2(2.5) Layer 1+2 SC error = 4.15e-14 Ha (exact FCI = -0.9360549200 per H2)
+  [PASS]
+
+=== ALL 6 MANDATORY PC-FMT UNIT TESTS PASSED in 81.56 s ===

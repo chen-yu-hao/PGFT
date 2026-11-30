@@ -1,0 +1,16 @@
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 0.8, "nao": 10, "conv": true, "s2": 0.0, "t": 1.05, "err_v2": 5.9, "err_v2t": 5.633, "Ecorr_fci": -117.969, "err_ccsdt": 0.204}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 1.0, "nao": 10, "conv": true, "s2": -0.0, "t": 1.39, "err_v2": 13.238, "err_v2t": 13.052, "Ecorr_fci": -165.886, "err_ccsdt": 0.142}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 1.4, "nao": 10, "conv": true, "s2": -0.0, "t": 1.38, "err_v2": 15.306, "err_v2t": 15.027, "Ecorr_fci": -338.38, "err_ccsdt": -10.071}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 1.8, "nao": 10, "conv": true, "s2": -0.0, "t": 1.42, "err_v2": 24.161, "err_v2t": 19.516, "Ecorr_fci": -627.798, "err_ccsdt": -166.112}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 2.2, "nao": 10, "conv": true, "s2": -0.0, "t": 1.25, "err_v2": 9.845, "err_v2t": 7.066, "Ecorr_fci": -948.38, "err_ccsdt": -186.634}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 2.6, "nao": 10, "conv": true, "s2": -0.0, "t": 1.74, "err_v2": 2.69, "err_v2t": 1.865, "Ecorr_fci": -1206.625, "err_ccsdt": -74.562}
+{"kind": "chain", "n": 10, "basis": "sto-3g", "R": 3.2, "nao": 10, "conv": true, "s2": -0.0, "t": 1.69, "err_v2": 0.064, "err_v2t": 0.064, "Ecorr_fci": -1445.762, "err_ccsdt": -41.884}
+{"kind": "ring", "n": 8, "basis": "sto-3g", "R": 1.0, "nao": 8, "conv": true, "s2": 0.0, "t": 0.91, "err_v2": 7.146, "err_v2t": 6.755, "Ecorr_fci": -175.16, "err_ccsdt": -2.239}
+{"kind": "ring", "n": 8, "basis": "sto-3g", "R": 1.5, "nao": 8, "conv": true, "s2": 0.0, "t": 0.77, "err_v2": 2.435, "err_v2t": -0.757, "Ecorr_fci": -349.667, "err_ccsdt": -54.158}
+{"kind": "ring", "n": 8, "basis": "sto-3g", "R": 2.0, "nao": 8, "conv": true, "s2": -0.0, "t": 0.85, "err_v2": 7.704, "err_v2t": 7.704, "Ecorr_fci": -692.976, "err_ccsdt": -144.762}
+{"kind": "ring", "n": 8, "basis": "sto-3g", "R": 2.5, "nao": 8, "conv": true, "s2": 0.0, "t": 0.7, "err_v2": 3.74, "err_v2t": 3.735, "Ecorr_fci": -917.801, "err_ccsdt": -223.514}
+{"kind": "chain", "n": 6, "basis": "6-31g", "R": 1.0, "nao": 12, "conv": true, "s2": -0.0, "t": 1.27, "err_v2": 3.513, "err_v2t": 3.189, "Ecorr_fci": -99.423, "err_ccsdt": 0.166}
+{"kind": "chain", "n": 6, "basis": "6-31g", "R": 1.5, "nao": 12, "conv": true, "s2": 0.0, "t": 0.92, "err_v2": 6.589, "err_v2t": 4.77, "Ecorr_fci": -164.708, "err_ccsdt": -1.614}
+{"kind": "chain", "n": 6, "basis": "6-31g", "R": 2.0, "nao": 12, "conv": true, "s2": -0.0, "t": 0.93, "err_v2": 1.562, "err_v2t": -2.161, "Ecorr_fci": -284.26, "err_ccsdt": -39.888}
+{"kind": "chain", "n": 6, "basis": "6-31g", "R": 2.5, "nao": 12, "conv": true, "s2": -0.0, "t": 1.05, "err_v2": -4.265, "err_v2t": -6.204, "Ecorr_fci": -424.599, "err_ccsdt": -14.083}
+{"kind": "chain", "n": 6, "basis": "6-31g", "R": 3.0, "nao": 12, "conv": true, "s2": 0.0, "t": 1.05, "err_v2": -6.169, "err_v2t": -6.672, "Ecorr_fci": -542.042, "err_ccsdt": -28.112}
